@@ -1,0 +1,13 @@
+{
+  "brand": "LPR - Brand",
+  "roi_polygon": [[0.03, 0.40], [0.96, 0.40], [0.98, 0.90], [0.02, 0.90]],
+  "vehicle_confidence": 0.30,
+  "plate_confidence": 0.25,
+  "ocr_languages": ["en"],
+  "ocr_gpu": false,
+  "track_distance": 100,
+  "track_timeout": 2.5,
+  "ocr_interval_seconds": 0.7,
+  "dedupe_seconds": 5.0,
+  "show_roi": true
+}
